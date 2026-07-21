@@ -56,9 +56,6 @@ management.
 
 ## 📷 Dashboard Preview
 
-Save the uploaded screenshot in this repository as **dashboard.png** and
-GitHub will display it automatically.
-
 ![ATM Dashboard](dashboard.png)
 
 ## 🚀 Future Improvements
